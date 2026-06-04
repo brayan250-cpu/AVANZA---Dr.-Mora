@@ -8,7 +8,7 @@ export function LocationSection() {
       <div className="container">
         <SectionHeader
           badge="Visítanos"
-          headline="Estamos en el corazón de San Juan de Miraflores."
+          headline="Estamos en San Juan de Miraflores."
         />
 
         <div style={{
@@ -58,7 +58,8 @@ export function LocationSection() {
                 </p>
                 <p style={{ color: '#94A3B8', fontSize: '0.9rem', lineHeight: 1.7 }}>
                   Lunes a Viernes<br/>
-                  <span style={{ color: '#F0F6FF', fontWeight: 600 }}>Por confirmar con el consultorio</span>
+                  <span style={{ color: '#F0F6FF', fontWeight: 600 }}>Abierto — cierra a las 6:00 p.m.</span><br/>
+                  <span style={{ color: '#475569', fontSize: '0.82rem' }}>Sábados y domingos: consultar disponibilidad</span>
                 </p>
               </div>
 
@@ -69,7 +70,24 @@ export function LocationSection() {
                 borderRadius: '16px',
               }}>
                 <p style={{ color: '#38BDF8', fontSize: '0.75rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: '0.5rem' }}>
-                  📱 WhatsApp
+                  � Teléfono
+                </p>
+                <a
+                  href="tel:+51964055706"
+                  style={{ color: '#F0F6FF', fontWeight: 600, textDecoration: 'none', fontSize: '0.95rem' }}
+                >
+                  {BRAND.whatsappDisplay}
+                </a>
+              </div>
+
+              <div style={{
+                padding: '1.5rem',
+                background: '#050D1A',
+                border: '1px solid rgba(56,189,248,0.12)',
+                borderRadius: '16px',
+              }}>
+                <p style={{ color: '#38BDF8', fontSize: '0.75rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: '0.5rem' }}>
+                  �📱 WhatsApp
                 </p>
                 <a
                   href={`https://wa.me/${BRAND.whatsapp}`}
@@ -103,8 +121,8 @@ export function LocationSection() {
               gap: '1rem',
             }}>
               <iframe
-                title="Mapa de AVANZA TRAUMATOLOGÍA — Jr. Genaro Numa Llona 797, San Juan de Miraflores"
-                src="https://maps.google.com/maps?q=Jr.+Genaro+Numa+Llona+797+San+Juan+de+Miraflores+Lima+Peru&output=embed"
+                title="Mapa de AVANZA TRAUMATOLOGÍA — Maximiliano Carranza 1193, San Juan de Miraflores"
+                src="https://maps.google.com/maps?q=Maximiliano+Carranza+1193+San+Juan+de+Miraflores+Lima+Peru&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg) saturate(0.7)' }}

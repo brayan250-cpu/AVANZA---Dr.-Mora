@@ -8,14 +8,14 @@ export const BRAND = {
   domain: 'drmoratraumatologo.pe',
   cmp: '042861',
   rne: '021064',
-  address: 'Jr. Genaro Numa Llona 797, Zona D, San Juan de Miraflores, Lima',
+  address: 'Maximiliano Carranza 1193, San Juan de Miraflores, Lima 15081',
   addressShort: 'San Juan de Miraflores, Lima',
-  whatsapp: '51999999999', // Pendiente confirmar con cliente
-  whatsappDisplay: '+51 999 999 999',
+  whatsapp: '51964055706',
+  whatsappDisplay: '+51 964 055 706',
   email: 'consultas@avanzatraumatologia.pe',
   facebook: 'https://facebook.com/DrMoraCentroTraumatologico',
-  mapsUrl: 'https://maps.google.com/maps?q=Jr.+Genaro+Numa+Llona+797+San+Juan+de+Miraflores+Lima&output=embed',
-  mapsLink: 'https://maps.google.com/?q=Jr.+Genaro+Numa+Llona+797+San+Juan+de+Miraflores',
+  mapsUrl: 'https://maps.google.com/maps?q=Maximiliano+Carranza+1193+San+Juan+de+Miraflores+Lima+15081&output=embed',
+  mapsLink: 'https://maps.google.com/?q=Maximiliano+Carranza+1193,+San+Juan+de+Miraflores,+Lima+15081',
   scheduleUrl: '#contacto',
 };
 
